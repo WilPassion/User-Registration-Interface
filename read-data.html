@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registered Users</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<div id="header">
+    <a href="https://compass.uol/pt/home/" target="_blank" rel="noopener noreferrer">
+        <img src="assets/compass-logo.png" width="200" alt="compass-logo">
+    </a>
+</div>
+
+<!-- Back to Form -->
+<a href="index.html" id="data-link">
+    <img src="assets/READ-data.png" alt="Back to Form" width="90">
+</a>
+
+<!-- Central Container -->
+<div id="main-container">
+    <div id="form-container">
+        <h2>Registered Users</h2>
+        <div class="table-wrapper">
+            <table id="usersTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Gov ID</th>
+                        <th>Email</th>
+                        <th>Birthdate</th>
+                        <th>Gender</th>
+                        <th>Phone</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Data injected via JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer">
+        <span>&copy Compass UOL Tecnologia LTDA - 1996 - 2025 - All rights reserved</span>
+    </div>
+</div>
+
+<script>
+    // Lê os dados salvos no localStorage
+    const users = JSON.parse(localStorage.getItem('users')) || [];
+    const tbody = document.querySelector("#usersTable tbody");
+
+    users.forEach(user => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td>${user.userName}</td>
+            <td>${user.userGovId}</td>
+            <td>${user.userEmail}</td>
+            <td>${user.userBirth}</td>
+            <td>${user.userGender}</td>
+            <td>${user.userCountryCode} ${user.userPhone}</td>
+        `;
+        tbody.appendChild(row);
+    });
+</script>
+
+</body>
+</html>
