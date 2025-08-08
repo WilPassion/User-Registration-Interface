@@ -1,6 +1,6 @@
 # Projeto 1 (Sprint 1) - Artificial Intelligence 
 
-                                                  USER REGISTRATION INTERFACE SYSTEM
+                                                    USER REGISTRATION INTERFACE
 
 Este projeto – desenvolvido como parte da avaliação do Projeto 1, na Compass UOL – é um sistema de cadastro de usuários construído com HTML, CSS e JavaScript, utilizando o localStorage para persistência de dados no navegador.
 
