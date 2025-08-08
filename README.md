@@ -96,5 +96,4 @@ Este projeto – desenvolvido como parte da avaliação do Projeto 1, na Compass
 > 
 > ⇨ Caso deseje remover os registros salvos, selecione os usuários e confirme no botão "Delete Selected":  
 >
-> <img align="center" src="assets/know_how-delete_data-page1.png" alt="know_how-delete_data-page1" width="750">  
-> ------------------------------------------------------------------------------------------------
+> <img align="center" src="assets/know_how-delete_data-page1.png" alt="know_how-delete_data-page1" width="750">

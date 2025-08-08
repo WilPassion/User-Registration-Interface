@@ -65,35 +65,34 @@ This project – developed as part of Project 1 evaluation at Compass UOL – is
 > 
 > ⇨ Fill out the form with user data and click the **"Submit"** button to save the information to localStorage:  
 > 
-> <img align="center" src="assets/know_how-create-page1.png" alt="know_how-create-page1" width="750">  
+> <img align="center" src="assets/know_how-create-page1.png" alt="know_how-create-page1" width="900">  
 > 
 > ------------------------------------------------------------------------------------------------
 > 
 > ⇨ A dialog box will appear indicating that the operation was successfully completed!
 > 
-> <img align="center" src="assets/know_how-create-page2.png" alt="know_how-create-page2" width="750">  
+> <img align="center" src="assets/know_how-create-page2.png" alt="know_how-create-page2" width="900">  
 > 
 > ------------------------------------------------------------------------------------------------
 > 
 > ⇨ Using the "National ID" field in the form, a check is applied in the localStorage. If the user is already registered, a pop-up will appear with the option to **update** the record where you can choose to confirm or cancel the action:
 > 
-> <img align="center" src="assets/know_how-create-page3.png" alt="know_how-create-page3" width="750">  
+> <img align="center" src="assets/know_how-create-page3.png" alt="know_how-create-page3" width="900">  
 > 
 > ------------------------------------------------------------------------------------------------
 > 
 > ⇨ To view the saved data, click on the icon located at the top right-corner of the screen:
 > 
-> <img align="center" src="assets/know_how-read_data-page1.png" alt="know_how-read_data-page1" width="750">  
+> <img align="center" src="assets/know_how-read_data-page1.png" alt="know_how-read_data-page1" width="900">  
 > 
 > ------------------------------------------------------------------------------------------------
 > 
 > ⇨ The registered data will be displayed in table format placed on the page, as shown below:
 > 
-> <img align="center" src="assets/know_how-read_data-page2.png" alt="know_how-read_data-page2" width="750">  
+> <img align="center" src="assets/know_how-read_data-page2.png" alt="know_how-read_data-page2" width="900">  
 > 
 > ------------------------------------------------------------------------------------------------
 > 
 > ⇨ If you wish to delete saved records, select the users and confirm by clicking the "Delete Selected" button:
 > 
-> <img align="center" src="assets/know_how-delete_data-page1.png" alt="know_how-delete_data-page1" width="750">  
-> ------------------------------------------------------------------------------------------------
+> <img align="center" src="assets/know_how-delete_data-page1.png" alt="know_how-delete_data-page1" width="900">
