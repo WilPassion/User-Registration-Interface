@@ -66,20 +66,35 @@ Este projeto – desenvolvido como parte da avaliação do Projeto 1, na Compass
 >   
 > ⇨ Preencha o formulário com os dados do usuário e clique no botão **"Submit"** para os dados serem salvos no localStorage:  
 > 
-> <img align="center" src="assets/know_how-create-page1.png" alt="know_how-create-page1" width="700">  
+> <img align="center" src="assets/know_how-create-page1.png" alt="know_how-create-page1" width="750">  
 > 
 >  ------------------------------------------------------------------------------------------------
-> 
-> ⇨ Através do campo "National ID" do formulário é feito uma verificação no localStorage e, caso o usuário já esteja cadastrado, surge o pop-up com a opção de **atualizar** o registro: 
+
+> ⇨ Surgirá uma caixa de diálogo apontando que a operação foi concluída com sucesso!
 >
-> <img align="center" src="assets/know_how-create-page2.png" alt="know_how-create-page2" width="700">  
+> <img align="center" src="assets/know_how-create-page2.png" alt="know_how-create-page2" width="750">  
+>  
+>  ------------------------------------------------------------------------------------------------
+> 
+> ⇨ Através do campo "National ID" do formulário é feito uma verificação no localStorage e, caso o usuário já esteja cadastrado, surge o pop-up com a opção de **atualizar** o registro em que deverá optar por confirmar ou negar: 
+>
+> <img align="center" src="assets/know_how-create-page3.png" alt="know_how-create-page3" width="750">  
 >
 >  ------------------------------------------------------------------------------------------------
 > 
 > ⇨ Para a leitura dos dados clique no ícone localizado no canto superior direito da tela:  
 >  
-> <img align="center" src="assets/know_how-create-page3.png" alt="know_how-create-page3" width="700">  
->  
-> ⇨ Caso deseje remover os registros salvos, selecione os usuários e confirme no botão "Delete Selected":  
+> <img align="center" src="assets/know_how-read_data-page1.png" alt="know_how-read_data-page1" width="750">  
 > 
-> <img align="center" src="assets/know_how-read_data-page1.png" alt="know_how-read_data-page1" width="700">
+> ------------------------------------------------------------------------------------------------
+>
+ ⇨ A exibição dos registros será exibida em formato de tabela no centro da página, conforme apontado abaixo:  
+>  
+> <img align="center" src="assets/know_how-read_data-page2.png" alt="know_how-read_data-page2" width="750">  
+>  
+> ------------------------------------------------------------------------------------------------
+> 
+> ⇨ Caso deseje remover os registros salvos, selecione os usuários e confirme no botão "Delete Selected":  
+>
+> <img align="center" src="assets/know_how-delete_data-page1.png" alt="know_how-delete_data-page1" width="750">  
+> ------------------------------------------------------------------------------------------------
