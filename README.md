@@ -76,7 +76,7 @@ Este projeto – desenvolvido como parte da avaliação do Projeto 1, na Compass
 >  
 >  ------------------------------------------------------------------------------------------------
 > 
-> ⇨ Através do campo "National ID" do formulário é feito uma verificação no localStorage e, caso o usuário já esteja cadastrado, surge o pop-up com a opção de **atualizar** o registro em que deverá optar por confirmar ou negar: 
+> ⇨ Através do campo "National ID" do formulário é feito uma verificação no localStorage e, caso o usuário já esteja cadastrado, surgirá uma caixa de diálogo com a opção de **atualizar** o registro em que deverá optar por confirmar ou negar: 
 >
 > <img align="center" src="assets/know_how-create-page3.png" alt="know_how-create-page3" width="900">  
 >

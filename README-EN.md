@@ -10,7 +10,7 @@ This project – developed as part of Project 1 evaluation at Compass UOL – is
 
 ------------------------------------------------------------------------------------------------
 
-> ### **📁 Folders and Files Structure:**  
+> ### **📁 Folder and File Structure:**  
 > 
 > 📁 **sprint-1-july/** → index.html | read-data.html | README.md | README-EN.md    
 > |  
@@ -75,7 +75,7 @@ This project – developed as part of Project 1 evaluation at Compass UOL – is
 > 
 > ------------------------------------------------------------------------------------------------
 > 
-> ⇨ Using the "National ID" field in the form, a check is applied in the localStorage. If the user is already registered, a pop-up will appear with the option to **update** the record where you can choose to confirm or cancel the action:
+> ⇨ Using the "National ID" field in the form, a check is applied in the localStorage. If the user is already registered, a dialog box will appear with the option to **update** the record where you can choose to confirm or cancel the action:
 > 
 > <img align="center" src="assets/know_how-create-page3.png" alt="know_how-create-page3" width="900">  
 > 
