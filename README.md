@@ -69,7 +69,7 @@ Este projeto – desenvolvido como parte da avaliação do Projeto 1, na Compass
 > <img align="center" src="assets/know_how-create-page1.png" alt="know_how-create-page1" width="750">  
 > 
 >  ------------------------------------------------------------------------------------------------
-
+> 
 > ⇨ Surgirá uma caixa de diálogo apontando que a operação foi concluída com sucesso!
 >
 > <img align="center" src="assets/know_how-create-page2.png" alt="know_how-create-page2" width="750">  
@@ -88,7 +88,7 @@ Este projeto – desenvolvido como parte da avaliação do Projeto 1, na Compass
 > 
 > ------------------------------------------------------------------------------------------------
 >
- ⇨ A exibição dos registros será exibida em formato de tabela no centro da página, conforme apontado abaixo:  
+> ⇨ A exibição dos registros será exibida em formato de tabela no centro da página, conforme apontado abaixo:  
 >  
 > <img align="center" src="assets/know_how-read_data-page2.png" alt="know_how-read_data-page2" width="750">  
 >  
