@@ -28,8 +28,6 @@ const clearFormFields = () => {
     document.getElementById("userEmail").value = "";
     document.getElementById("userBirth").value = "";
     document.getElementById("userGender").value = "";
-
-    // Mantém o código do país como +55 (ou o que estiver selecionado)
     document.getElementById("userPhone").value = "";
 };
 
@@ -41,27 +39,33 @@ document.addEventListener("DOMContentLoaded", () => {
         const formData = getFormData();
         const newUser = createUser(formData);
 
+        // Retrieves the list of users from localStorage. If there are none, it initializes as an empty array.
         const users = JSON.parse(localStorage.getItem("users")) || [];
 
         // Verify user existence
         const existingIndex = users.findIndex(user => user.nationalID === newUser.nationalID);
         
-        if (existingIndex !== -1) {
+        if (existingIndex !== -1) { // findIndex finds index != - 1 -> There's a user, execute the conditional
+
             // There is a user 
             const confirmUpdate = confirm("User already registered. Do you want to update the record?");
 
             if (confirmUpdate) {
+
                 // CONFIRMATION -> Update user data registration
-                users[existingIndex] = newUser;
-                localStorage.setItem("users", JSON.stringify(users));
+                users[existingIndex] = newUser; // Update the old user data with the newUser
+                localStorage.setItem("users", JSON.stringify(users)); // save the the newUser converting back to string in the localStorage 
                 alert("User updated successfully!");
+
             } else {
+
                 // Canceling... 
                 alert("User update canceled.");
             }
+            
         } else {
             // Creating user...
-            users.push(newUser);
+            users.push(newUser); // Push the non-existent user 
             localStorage.setItem("users", JSON.stringify(users));
             alert("User registered successfully!");
             clearFormFields();
